@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login – FlexMail</title>
+  <meta name="description" content="Log in to your FlexMail account to access your secure email dashboard." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Toast Container -->
+  <div id="toast-container"></div>
+
+  <div class="auth-wrapper">
+    <!-- Brand -->
+    <div class="brand" style="margin-bottom:1.4rem;">
+      <div class="brand-icon">✉️</div>
+      <span class="brand-name">FlexMail</span>
+    </div>
+
+    <div class="card">
+      <h1 class="card-title">Welcome back</h1>
+      <p class="card-subtitle">Sign in to continue to your inbox</p>
+
+      <!-- Alert -->
+      <div class="alert alert-error" id="login-alert" role="alert"></div>
+
+      <!-- Form -->
+      <form id="login-form" novalidate>
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <div class="input-wrap">
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            />
+            <span class="icon">📧</span>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap" style="position:relative;">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            />
+            <span class="icon">🔒</span>
+            <button type="button" class="pwd-toggle" aria-label="Toggle password visibility">👁️</button>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="btn btn-primary" id="login-btn" style="position:relative;margin-top:0.5rem;">
+          <div class="spinner" id="login-spinner"></div>
+          <span class="btn-label">Sign In</span>
+        </button>
+      </form>
+
+      <div class="divider">or</div>
+
+      <div class="card-footer">
+        Don't have an account? <a href="signup.html">Create one</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
